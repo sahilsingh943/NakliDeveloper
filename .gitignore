@@ -1,0 +1,14 @@
+# Installed or built again by npm
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+
+# Keys and secrets
+.env*
+client_secret*.json
+
+# Local only
+supabase/.temp
+.DS_Store
+*.log

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  // `supabase config push` changes only what is written here. Everything else stays as set in the dashboard.
+  "project_id": "Nakli_Developer",
+  "db": { "major_version": 17 },
+  "auth": {
+    // Add the real address here when the site goes live.
+    "site_url": "http://localhost:3001",
+    "additional_redirect_urls": ["http://localhost:3001/login", "http://localhost:3001/reset"]
+  }
+}
